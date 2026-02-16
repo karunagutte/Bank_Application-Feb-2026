@@ -1,0 +1,1 @@
+pytest -v -n=auto --html=HTML_Reports\OrangeHRM_report.html --alluredir=AllureReports  --browser=chrome
