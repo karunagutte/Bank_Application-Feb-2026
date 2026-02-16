@@ -1,1 +1,1 @@
-pytest -v -n=auto --html=HTML_Reports\OrangeHRM_report.html --alluredir=AllureReports  --browser=chrome
+pytest -v -n=auto --html=HTML_Reports\Bank_App_report.html --alluredir=Allure_Reports  --browser=chrome
